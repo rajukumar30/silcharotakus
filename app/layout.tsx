@@ -1,0 +1,1 @@
+import type { Metadata } from 'next';import './globals.css';export const metadata:Metadata={title:'Winter Fest 2026 | Silchar Otakus',description:"6 December 2026 · Children's Park, Silchar"};export default function Layout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>}
