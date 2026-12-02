@@ -1,0 +1,1 @@
+export const tickets = {year:2026, phase:'Phase 2', bookingUrl:'https://forms.gle/pzTtdyqeXP54pN4F7', passes:[{name:'General Pass',description:'Phase 2',price:'₹250'},{name:'Pair Pass',description:'Two entries · Save ₹50',price:'₹450'},{name:'Group Offer',description:'Bring your squad',price:'Buy 4, Get 1 Free'}]};
