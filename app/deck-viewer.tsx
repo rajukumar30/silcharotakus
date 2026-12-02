@@ -1,0 +1,4 @@
+'use client';
+import {useState} from 'react';
+const pdf='https://silcharotakus.ronen.in/sponsors_deck.pdf';
+export default function DeckViewer(){const [open,setOpen]=useState(false);return <div className="deck-viewer"><div className="deck-toolbar"><small>WINTER FEST 2026 / PDF</small><a href={pdf} target="_blank" rel="noopener noreferrer">Open original PDF ↗</a></div>{open?<iframe title="Winter Fest sponsorship deck" src={'https://docs.google.com/gview?embedded=true&url='+encodeURIComponent(pdf)} sandbox="allow-scripts allow-same-origin" referrerPolicy="no-referrer"/>:<div style={{padding:'32px 20px',textAlign:'center'}}><p style={{margin:'0 auto 18px'}}>Explore the Winter Fest sponsorship deck.</p><button className="cta" onClick={()=>setOpen(true)}>View sponsorship deck</button></div>}{open&&<p><button onClick={()=>setOpen(false)}>Close viewer</button> · If the viewer fails, use the original PDF link above.</p>}</div>}
