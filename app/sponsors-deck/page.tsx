@@ -1,3 +1,2 @@
-const pdf='https://silcharotakus.ronen.in/sponsors_deck.pdf';
-function SponsorViewer(){return <div className="deck-viewer"><div className="deck-toolbar"><small>WINTER FEST 2026 / PDF</small><a href={pdf} target="_blank" rel="noopener noreferrer">Open PDF ↗</a></div><iframe title="Winter Fest 2026 sponsorship deck" src={'https://docs.google.com/gview?embedded=true&url='+encodeURIComponent(pdf)} loading="lazy" allowFullScreen/><p>Having trouble viewing? <a href={pdf} target="_blank" rel="noopener noreferrer">Open or save the original PDF ↗</a></p></div>}
-export default function Sponsor(){return <main className="sponsor-page"><a href="/">← Back to fest</a><p><small>SILCHAR OTAKUS · WINTER FEST 2026</small></p><h2>Sponsor's <i>deck.</i></h2><p>Explore the complete Winter Fest sponsorship deck below.</p><SponsorViewer/></main>}
+import DeckViewer from "../deck-viewer";
+export default function Sponsor(){return <main className="sponsor-page"><a href="/">← Back to fest</a><p><small>SILCHAR OTAKUS · WINTER FEST 2026</small></p><h2>Sponsor's <i>deck.</i></h2><p>Explore the complete Winter Fest sponsorship deck below.</p><DeckViewer/></main>}
